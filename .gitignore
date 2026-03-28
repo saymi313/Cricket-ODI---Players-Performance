@@ -1,0 +1,14 @@
+# Ignore all markdown files except README.md
+*.md
+!README.md
+
+# Python environment
+__pycache__/
+*.pyc
+
+# Dataset and Output (Optional, but included derived datasets as they might be large)
+# ODI_data.csv
+# ODI_data_kmeans.csv
+
+# macOS system files
+.DS_Store
